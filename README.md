@@ -1,0 +1,1 @@
+# tudyMate-CAPSTONE-yakuni-uch-qismli-to-liq-deploy-qilingan-loyiha
